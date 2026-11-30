@@ -1,0 +1,30 @@
+# KiCad: copias de seguridad y archivos temporales
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_pro-bak
+*.kicad_prl-bak
+*.sch-bak
+*.pcb-bak
+*.lck
+fp-info-cache
+*.net
+*.dsn
+*.ses
+
+# Exportaciones de fabricación / 3D (generadas, no versionadas)
+*.wrl
+*.step
+*.stp
+*.gbr
+*.drl
+*.gbrjob
+*.pos
+*.csv
+
+# Sistema operativo / editores
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+*.swp
