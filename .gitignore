@@ -28,3 +28,7 @@ Thumbs.db
 desktop.ini
 *~
 *.swp
+
+# KiCad: marcador de autoguardado (contiene rutas absolutas locales)
+\#auto_saved_files\#
+_autosave-*
